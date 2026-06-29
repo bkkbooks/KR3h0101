@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3h0101/v1
+canonical_location: https://kanripo.org/bkk/KR3h0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 棋品一卷
+  identifiers:
+    krp: KR3h0101
+  tags:
+    kr-categories: KR3h
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3h0101.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3h0101_001.yaml, hash: 'sha256:1fe17cc101dd8cb720000a9b994d5bd629e547e6ec44a1443438b71e5b72fab9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3h0101_001.markers.yaml, hash: 'sha256:6ff6b314c411ebdb2796fe0cf54cffe2eb71ca563d40d4d2c3fc8dc49dcbc536'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3h0101_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 327
+  label: 棋品一卷
+  type: section
+  level: 1
+hash: sha256:0065dce081d29e2684b19ad1a9cfc3d99f8253adb118e73ec022d14d50ed68be
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
