@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3h0101_001.yaml, hash: 'sha256:1fe17cc101dd8cb720000a9b994d5bd629e547e6ec44a1443438b71e5b72fab9'}
+  - {seq: 1, filename: KR3h0101_001.yaml, hash: 'sha256:1b11319e276e7508cfe39cebedbec455566e7fa05e17c4b42b9e0ff3b628dc4d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3h0101_001.markers.yaml, hash: 'sha256:6ff6b314c411ebdb2796fe0cf54cffe2eb71ca563d40d4d2c3fc8dc49dcbc536'}
+  - {seq: 1, role: markers, filename: assets/KR3h0101_001.markers.yaml, hash: 'sha256:a0aad2ca8becf5b1db8725396a235aebb45e883d6c5947561869c7b1854725d8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 棋品一卷
   type: section
   level: 1
-hash: sha256:0065dce081d29e2684b19ad1a9cfc3d99f8253adb118e73ec022d14d50ed68be
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3f18c230936ad31f9e9a75ccc74453f4baf11c8809c5968cadd11d93f93c9424
