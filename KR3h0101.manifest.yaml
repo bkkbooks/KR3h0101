@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3h0101/v1
 canonical_location: https://kanripo.org/bkk/KR3h0101/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 棋品一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3h0101_001.yaml, hash: 'sha256:1b11319e276e7508cfe39cebedbec455566e7fa05e17c4b42b9e0ff3b628dc4d'}
+  - {seq: 1, filename: KR3h0101_001.yaml, hash: 'sha256:8d8d8a027eb147219d8b5f06371f7bb6498bf7ec305969d214f9591f93963974'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3h0101_001.markers.yaml, hash: 'sha256:a0aad2ca8becf5b1db8725396a235aebb45e883d6c5947561869c7b1854725d8'}
+  - {seq: 1, role: markers, filename: assets/KR3h0101_001.markers.yaml, hash: 'sha256:d05d2b9f192a29c8e2b5959da7505d4c0e84a036beb34c62111b4434d5419874'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 棋品一卷
   type: section
   level: 1
-hash: sha256:3f18c230936ad31f9e9a75ccc74453f4baf11c8809c5968cadd11d93f93c9424
+hash: sha256:6f38482ef7f4e4109aea58ee30e916556af61f95d9b62bb2c74c79fd8986d4f8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
